@@ -1,11 +1,11 @@
-[index (2).html](https://github.com/user-attachments/files/33994128/index.2.html)
+[index (4).html](https://github.com/user-attachments/files/34562867/index.4.html)
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Joshua Webb — Educator, Community Schools Leader & Program Designer</title>
-<meta name="description" content="Joshua Webb is an educator, community schools leader, and program designer in North Carolina working to close achievement gaps.">
+<title>Joshua Webb — Educator, Extended Learning Practitioner & Program Designer</title>
+<meta name="description" content="Joshua Webb is an educator, extended learning practitioner, and program designer in North Carolina working to close achievement gaps.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -162,12 +162,12 @@
   <div class="wrap">
     <div class="hero-name">Joshua Webb <span class="pron">(he/him)</span></div>
     <h1>A child's zip code should never set the ceiling on their education.</h1>
-    <p class="hero-lead">I'm an educator, community schools leader, and program designer. I build learning that reaches students in the classroom, in the hours around it, and in the communities that need it most.</p>
+    <p class="hero-lead">I'm an educator, extended learning practitioner, and program designer. I build learning that reaches students in the classroom, in the hours around it, and in the communities that need it most.</p>
     <div class="hero-cta">
       <a href="#portfolio" class="btn btn-primary">See my work</a>
       <a href="#contact" class="btn btn-ghost">Get in touch</a>
     </div>
-    <p class="hero-meta">Raleigh, North Carolina. Site Director at Chapel Hill-Carrboro City Schools and graduate student at UNC Chapel Hill.</p>
+    <p class="hero-meta">Raleigh, North Carolina. Program Director at the City of Raleigh's John Chavis Community Center and graduate student at UNC Chapel Hill.</p>
   </div>
 </section>
 
@@ -184,7 +184,7 @@
         <blockquote class="quote">A zip code should never determine the trajectory of a child's life.<cite>The belief behind everything I build.</cite></blockquote>
         <dl class="fastfacts">
           <div><dt>Based in</dt><dd>Raleigh, NC</dd></div>
-          <div><dt>Current role</dt><dd>Site Director, CHCCS</dd></div>
+          <div><dt>Current role</dt><dd>Program Director, City of Raleigh</dd></div>
           <div><dt>Studying</dt><dd>M.A., UNC Chapel Hill</dd></div>
           <div><dt>Works across</dt><dd>Schools, enrichment, access</dd></div>
         </dl>
@@ -212,12 +212,12 @@
     <div class="sec-head"><p class="sec-kicker">Experience</p><h2>A record across every setting</h2></div>
     <div class="timeline">
       <div class="tl-item">
-        <div class="tl-date">Aug 2026 &ndash; Present</div>
-        <h3>Community School Site Director</h3>
-        <div class="tl-org">Chapel Hill-Carrboro City Schools</div>
+        <div class="tl-date">Apr 2026 &ndash; Present</div>
+        <h3>Program Director &amp; Teens Program Coordinator</h3>
+        <div class="tl-org">City of Raleigh, John Chavis Community Center</div>
         <ul>
-          <li>Lead a K&ndash;5 enrichment program for 40+ students, scaling to 80+ on workdays.</li>
-          <li>Hire and train staff; coordinate daily with 20+ educators and 40+ families.</li>
+          <li>Lead year-round and summer operations for a municipal youth center, from a 55-hour-per-week camp for 45+ campers to ongoing teen programming.</li>
+          <li>Hire and train staff, design enrichment and community events, and analyze program assessments to inform leadership decisions.</li>
         </ul>
       </div>
       <div class="tl-item">
@@ -227,15 +227,6 @@
         <ul>
           <li>Designing a multisensory literacy toolkit for students with reading disabilities.</li>
           <li>Mapped funding and literacy gaps across Eastern NC to guide the work.</li>
-        </ul>
-      </div>
-      <div class="tl-item">
-        <div class="tl-date">Apr 2026 &ndash; Aug 2026</div>
-        <h3>Program Director, Youth Camp</h3>
-        <div class="tl-org">City of Raleigh, John Chavis Community Center</div>
-        <ul>
-          <li>Ran a 55-hour-per-week camp for 45+ campers with a team of 8.</li>
-          <li>Delivered 495 hours of STEM, literacy, and creative programming.</li>
         </ul>
       </div>
       <div class="tl-item">
